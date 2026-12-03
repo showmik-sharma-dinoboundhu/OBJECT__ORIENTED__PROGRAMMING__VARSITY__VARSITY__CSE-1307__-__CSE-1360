@@ -1,26 +1,26 @@
-#include<bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
-class Student
-{
-    int id;
+class Rectangle {
+public:
+    int width, height;
 
-    public:
-        Student(int x)
-        {
-            id = x;
-        }
+    Rectangle(int w, int h) {
+        width = w;
+        height = h;
+    }
 
-        void display()
-        {
-            cout << "ID: " << id << endl;
-        }
+    int area() {
+        return width * height;
+    }
 };
 
-int main()
-{
-    Student s(101);
-    s.display();
+int main() {
+    Rectangle rect1(3, 4);
+    Rectangle rect2(5, 6);
+
+    cout << "Area 1: " << rect1.area() << endl;
+    cout << "Area 2: " << rect2.area() << endl;
 
     return 0;
 }
