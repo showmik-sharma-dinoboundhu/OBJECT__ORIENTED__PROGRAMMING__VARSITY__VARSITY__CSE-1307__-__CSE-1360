@@ -3,21 +3,24 @@ using namespace std;
 
 class Complex {
 public:
-    int real, image;
+    int real, img;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
-        image = i;
+        img = i;
     }
 
-    Complex operator++() {
+    Complex operator++() 
+    {
         real++;
 
-        return Complex(real, image);
+        return Complex(real, img);
     }
 
-    void display() {
-        cout << real << "+" << image << "i" << endl;
+    void display() 
+    {
+        cout << real << "+" << img << "i" << endl;
     }
 };
 

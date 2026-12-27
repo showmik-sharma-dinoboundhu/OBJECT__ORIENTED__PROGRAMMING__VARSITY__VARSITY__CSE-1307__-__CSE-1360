@@ -1,29 +1,33 @@
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
-class Complex {
+class Complex 
+{
 public:
-    int real, imag;
+    int real, img;
 
     Complex(int r, int i) {
         real = r;
-        imag = i;
+        img = i;
     }
 
-    Complex operator++(int) {
-        Complex temp(real, imag);
+    Complex operator++(int) 
+    {
+        Complex temp(real, img);
 
         real++;
 
         return temp;
     }
 
-    void display() {
-        cout << real << "+" << imag << "i" << endl;
+    void display() 
+    {
+        cout << real << "+" << img << "i" << endl;
     }
 };
 
-int main() {
+int main() 
+{
     Complex x(2, 3);
 
     Complex y = x++;

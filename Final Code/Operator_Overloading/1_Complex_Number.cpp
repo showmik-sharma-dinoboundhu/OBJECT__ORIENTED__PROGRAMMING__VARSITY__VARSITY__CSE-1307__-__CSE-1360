@@ -3,16 +3,19 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Complex {
+class Complex 
+{
 public:
     int real, imag;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
         imag = i;
     }
 
-    void display() {
+    void display() 
+    {
         cout << real << "+" << imag << "i" << endl;
     }
 };

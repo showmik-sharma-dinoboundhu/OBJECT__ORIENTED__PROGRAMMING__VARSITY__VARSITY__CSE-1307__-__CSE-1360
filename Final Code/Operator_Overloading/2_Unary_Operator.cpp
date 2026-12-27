@@ -3,30 +3,35 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Complex {
+class Complex
+{
 public:
     int real, imag;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
         imag = i;
     }
 
-    void operator++() {
+    void operator++() 
+    {
         real++;
     }
 
-    void display() {
+    void display() 
+    {
         cout << real << "+" << imag << "i" << endl;
     }
 };
 
-int main() {
-    Complex x(2, 3);
+int main() 
+{
+    Complex c(2, 3);
 
-    ++x;
+    ++c;
 
-    x.display();
+    c.display();
 
     return 0;
 }
