@@ -1,24 +1,30 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Printer {
+class Printer 
+{
 public:
-    void print() {
+    void print() 
+    {
         cout << "Printing\n";
     }
 };
 
-class Scanner {
+class Scanner 
+{
 public:
-    void scan() {
+    void scan() 
+    {
         cout << "Scanning\n";
     }
 };
 
-class AllInOne : public Printer, public Scanner {
+class AllInOne : public Printer, public Scanner 
+{
 };
 
-int main() {
+int main() 
+{
     AllInOne obj;
 
     obj.print();

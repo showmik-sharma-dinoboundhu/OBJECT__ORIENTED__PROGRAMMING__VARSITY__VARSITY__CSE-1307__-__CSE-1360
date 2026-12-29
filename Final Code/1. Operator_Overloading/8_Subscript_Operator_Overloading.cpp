@@ -1,15 +1,17 @@
 // Subscript Operator Overloading (Safe Array)
 
-#include <iostream>
-#include <stdexcept>
+#include <bits/stdc++.h>
 using namespace std;
 
-class SafeArray {
+class SafeArray 
+{
     int arr[5] = {10, 20, 30, 40, 50};
 
 public:
-    int& operator[](int index) {
-        if (index < 0 || index >= 5) {
+    int& operator[](int index) 
+    {
+        if (index < 0 || index >= 5) 
+        {
             throw out_of_range("Invalid Index!");
         }
 
@@ -17,7 +19,8 @@ public:
     }
 };
 
-int main() {
+int main() 
+{
     SafeArray a;
 
     cout << a[2] << endl;

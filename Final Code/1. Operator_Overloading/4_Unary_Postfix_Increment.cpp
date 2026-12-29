@@ -6,18 +6,19 @@ class Complex
 public:
     int real, img;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
         img = i;
     }
 
     Complex operator++(int) 
     {
-        Complex temp(real, img);
+        Complex tmp(real, img);
 
         real++;
 
-        return temp;
+        return tmp;
     }
 
     void display() 

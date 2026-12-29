@@ -1,30 +1,35 @@
 #include <iostream>
 using namespace std;
 
-class Complex {
+class Complex 
+{
 public:
-    int real, imag;
+    int real, img;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
-        imag = i;
+        img = i;
     }
 
-    Complex operator+(Complex obj) {
-        Complex temp(0, 0);
+    Complex operator+(Complex obj) 
+    {
+        Complex tmp(0, 0);
 
-        temp.real = real + obj.real;
-        temp.imag = imag + obj.imag;
+        tmp.real = real + obj.real;
+        tmp.img = img + obj.img;
 
-        return temp;
+        return tmp;
     }
 
-    void display() {
-        cout << real << "+" << imag << "i" << endl;
+    void display() 
+    {
+        cout << real << "+" << img << "i" << endl;
     }
 };
 
-int main() {
+int main() 
+{
     Complex x(2, 3);
     Complex y(4, 5);
 

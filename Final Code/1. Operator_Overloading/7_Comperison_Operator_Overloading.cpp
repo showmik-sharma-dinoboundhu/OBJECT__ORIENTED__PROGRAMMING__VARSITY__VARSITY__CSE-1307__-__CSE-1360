@@ -1,26 +1,30 @@
-#include <iostream>
-#include <cmath>
+#include <bits/stdc++.h>
 using namespace std;
 
-class Complex {
+class Complex 
+{
 public:
-    int real, imag;
+    int real, img;
 
-    Complex(int r, int i) {
+    Complex(int r, int i) 
+    {
         real = r;
-        imag = i;
+        img = i;
     }
 
-    float modulus() {
-        return sqrt(real * real + imag * imag);
+    float modulus() 
+    {
+        return sqrt(real * real + img * img);
     }
 
-    bool operator<(Complex obj) {
+    bool operator<(Complex obj) 
+    {
         return modulus() < obj.modulus();
     }
 };
 
-int main() {
+int main() 
+{
     Complex c1(2, 3);
     Complex c2(1, 2);
 

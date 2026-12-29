@@ -1,28 +1,34 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Person {
+class Person 
+{
 public:
     void speak() {
         cout << "Speaking\n";
     }
 };
 
-class Employee : public Person {
+class Employee : public Person 
+{
 public:
-    void work() {
+    void work() 
+    {
         cout << "Working\n";
     }
 };
 
-class Manager : public Employee {
+class Manager : public Employee 
+{
 public:
-    void lead() {
+    void lead() 
+    {
         cout << "Leading\n";
     }
 };
 
-int main() {
+int main() 
+{
     Manager m;
 
     m.speak();
