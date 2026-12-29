@@ -1,21 +1,26 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Animal {
+class Animal 
+{
 public:
-    virtual ~Animal() {
+    virtual ~Animal() 
+    {
         cout << "Animal destructor" << endl;
     }
 };
 
-class Dog : public Animal {
+class Dog : public Animal 
+{
 public:
-    ~Dog() override {
+    ~Dog() override 
+    {
         cout << "Dog destructor" << endl;
     }
 };
 
-int main() {
+int main() 
+{
     Animal* ptr = new Dog();
 
     delete ptr;

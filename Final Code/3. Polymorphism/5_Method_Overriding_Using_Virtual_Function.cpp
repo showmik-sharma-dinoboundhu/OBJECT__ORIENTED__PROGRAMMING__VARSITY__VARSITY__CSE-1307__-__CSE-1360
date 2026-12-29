@@ -1,21 +1,26 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Shape {
+class Shape 
+{
 public:
-    virtual void area() {
+    virtual void area() 
+    {
         cout << "Calculating area" << endl;
     }
 };
 
-class Circle : public Shape {
+class Circle : public Shape 
+{
 public:
-    void area() override {
+    void area() override 
+    {
         cout << "Area of circle" << endl;
     }
 };
 
-int main() {
+int main() 
+{
     Shape* p;
     Circle c;
 

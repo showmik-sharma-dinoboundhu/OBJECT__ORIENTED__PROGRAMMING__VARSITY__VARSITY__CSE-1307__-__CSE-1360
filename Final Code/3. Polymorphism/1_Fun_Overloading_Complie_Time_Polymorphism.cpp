@@ -1,18 +1,22 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Calculator {
+class Calculator 
+{
 public:
-    int add(int a, int b) {
+    int add(int a, int b) 
+    {
         return a + b;
     }
 
-    double add(double a, double b) {
+    double add(double a, double b) 
+    {
         return a + b;
     }
 };
 
-int main() {
+int main() 
+{
     Calculator c;
 
     cout << c.add(5, 3) << endl;

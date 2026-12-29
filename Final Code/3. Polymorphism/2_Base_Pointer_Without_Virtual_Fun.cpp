@@ -1,25 +1,31 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Animal {
+class Animal 
+{
 public:
-    void sound() {
+    void sound() 
+    {
         cout << "Animal sound" << endl;
     }
 };
 
-class Dog : public Animal {
+class Dog : public Animal 
+{
 public:
-    void sound() {
+    void sound() 
+    {
         cout << "Dog barks" << endl;
     }
 };
 
-int main() {
+int main() 
+{
     Dog d;
     Animal* ptr = &d;
 
     ptr->sound();
+    d.sound();
 
     return 0;
 }
