@@ -2,13 +2,15 @@
 using namespace std;
 
 template <typename T>
-void swapValues(T &a, T &b) {
-    T temp = a;
+void swapValues(T &a, T &b) 
+{
+    T tmp = a;
     a = b;
-    b = temp;
+    b = tmp;
 }
 
-int main() {
+int main() 
+{
     int a = 10, b = 20;
 
     swapValues(a, b);

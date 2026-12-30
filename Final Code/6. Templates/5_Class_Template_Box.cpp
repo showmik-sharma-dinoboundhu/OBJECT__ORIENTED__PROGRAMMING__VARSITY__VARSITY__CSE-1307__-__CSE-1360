@@ -2,24 +2,29 @@
 using namespace std;
 
 template <typename T>
-class Box {
+class Box 
+{
     T value;
 
 public:
-    Box(T v) {
+    Box(T v) 
+    {
         value = v;
     }
 
-    T getValue() {
+    T getValue() 
+    {
         return value;
     }
 
-    void setValue(T v) {
+    void setValue(T v) 
+    {
         value = v;
     }
 };
 
-int main() {
+int main() 
+{
     Box<int> a(10);
     Box<double> b(3.14);
 
