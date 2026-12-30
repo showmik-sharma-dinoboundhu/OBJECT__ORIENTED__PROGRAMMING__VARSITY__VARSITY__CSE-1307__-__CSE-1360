@@ -1,7 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     double x = 1234.567;
 
     cout << fixed << setprecision(2) << x << endl;

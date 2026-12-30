@@ -1,7 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     string name1 = "Rahim";
     string name2 = "Karim";
     string name3 = "Nadia";
