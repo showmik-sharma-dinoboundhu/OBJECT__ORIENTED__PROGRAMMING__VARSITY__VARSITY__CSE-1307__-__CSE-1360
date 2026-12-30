@@ -1,12 +1,14 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-istream& clearLine(istream& in) {
+istream& clearLine(istream& in) 
+{
     in.ignore(numeric_limits<streamsize>::max(), '\n');
     return in;
 }
 
-int main() {
+int main() 
+{
     int age;
     string name;
 

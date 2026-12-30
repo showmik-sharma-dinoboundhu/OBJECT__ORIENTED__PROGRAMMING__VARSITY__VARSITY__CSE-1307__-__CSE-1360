@@ -1,10 +1,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     ifstream file("student.txt");
 
-    if (!file) {
+    if (!file) 
+    {
         cout << "File not found!";
         return 1;
     }
@@ -12,7 +14,8 @@ int main() {
     string name;
     int marks;
 
-    while (file >> name >> marks) {
+    while (file >> name >> marks) 
+    {
         cout << name << " scored " << marks << endl;
     }
 

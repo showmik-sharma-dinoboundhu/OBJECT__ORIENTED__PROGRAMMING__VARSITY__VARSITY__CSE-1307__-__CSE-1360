@@ -1,10 +1,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     ofstream file("student.txt");
 
-    if (!file) {
+    if (!file) 
+    {
         cout << "Unable to open file";
         return 1;
     }

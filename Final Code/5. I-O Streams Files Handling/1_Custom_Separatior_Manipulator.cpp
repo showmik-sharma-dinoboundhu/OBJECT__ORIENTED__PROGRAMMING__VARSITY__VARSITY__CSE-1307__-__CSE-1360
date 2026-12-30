@@ -1,11 +1,13 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-ostream& line(ostream& out) {
+ostream& line(ostream& out) 
+{
     return out;
 }
 
-int main() {
+int main() 
+{
     cout << "Student Results";
     cout << line;
     cout << "Rahim: 85";

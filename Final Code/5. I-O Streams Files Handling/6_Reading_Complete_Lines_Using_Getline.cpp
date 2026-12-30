@@ -1,16 +1,19 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     ifstream file("names.txt");
 
-    if (!file) {
+    if (!file) 
+    {
         return 1;
     }
 
     string name;
 
-    while (getline(file, name)) {
+    while (getline(file, name)) 
+    {
         cout << name << endl;
     }
 

@@ -1,7 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     int number = 12345;
 
     ofstream out("number.bin", ios::binary);

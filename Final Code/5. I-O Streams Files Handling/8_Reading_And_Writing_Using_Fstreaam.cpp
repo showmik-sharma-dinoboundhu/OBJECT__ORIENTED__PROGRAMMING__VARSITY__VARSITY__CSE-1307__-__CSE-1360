@@ -1,10 +1,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     fstream file("notes.txt", ios::in | ios::out | ios::trunc);
 
-    if (!file) {
+    if (!file) 
+    {
         return 1;
     }
 

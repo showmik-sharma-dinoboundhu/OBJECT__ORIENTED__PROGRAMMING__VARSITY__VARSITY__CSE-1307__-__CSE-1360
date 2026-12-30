@@ -1,20 +1,24 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main() 
+{
     ifstream file("numbers.txt");
 
-    if (!file) {
+    if (!file) 
+    {
         return 1;
     }
 
     int x;
 
-    while (file >> x) {
+    while (file >> x) 
+    {
         cout << x << endl;
     }
 
-    if (file.eof()) {
+    if (file.eof()) 
+    {
         cout << "End of file reached";
     }
 
