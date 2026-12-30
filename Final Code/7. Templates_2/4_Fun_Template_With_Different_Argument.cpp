@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-template <class T, class B>
-void display(T arr[], B size)
+template <class T1, class T2>
+void display(T1 arr[], T2 size)
 {
     for(int i = 0; i < size; i++)
     {
