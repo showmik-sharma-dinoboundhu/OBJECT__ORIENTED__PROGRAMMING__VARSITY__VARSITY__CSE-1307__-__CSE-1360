@@ -9,10 +9,14 @@
 using namespace std;
 
 int main() {
-    double x = 12.3456789;
+    // double x = 12.3456789;
 
+    // cout.precision(4);
+    // cout << x;
+
+    
     cout.precision(4);
-    cout << x;
+    cout << 12.345678;
 
     return 0;
 }
