@@ -28,10 +28,12 @@ int main()
     Complex c1(2, 3);
     Complex c2(1, 2);
 
-    if (c2 < c1) {
+    if (c2 < c1) 
+    {
         cout << "c2 is smaller.";
     }
-    else {
+    else 
+    {
         cout << "c1 is smaller.";
     }
 
