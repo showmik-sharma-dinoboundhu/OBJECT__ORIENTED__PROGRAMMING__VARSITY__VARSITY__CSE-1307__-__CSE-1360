@@ -14,6 +14,7 @@ int main()
 {
     cout << absoluteValue(-10) << endl;
     cout << absoluteValue(-5.5) << endl;
+    cout << absoluteValue(-.01) << endl;
 
     return 0;
 }
